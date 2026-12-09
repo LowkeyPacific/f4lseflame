@@ -243,14 +243,16 @@
    "tag": "Rendering Engine",
    "version": "updated till 26.1.x",
    "description": "Fast NVIDIA-only rendering engine for Sodium. Massive frame-rate gains on supported GPUs.",
-   "url": "https://github.com/drouarb/nvidium/releases"
+   "url": "https://modrinth.com/mod/nvidium",
+   "image": "https://cdn.modrinth.com/data/SfMw2IZN/dfd2ee7b56197c430090e38936c7e0254790f61f.png"
   },
   {
    "name": "Reflex AntiLag",
    "tag": "Latency",
    "version": "updated till 1.21.11",
    "description": "Implements NVIDIA Reflex in Minecraft to cut end-to-end system latency.",
-   "url": "https://modrinth.com/mod/reflex-antilag"
+   "url": "https://modrinth.com/mod/reflex-antilag",
+   "image": "https://cdn.modrinth.com/data/WTVzusYD/ae886cc91c4be3e57cf2ba6ba3c6b32b5d9918cf.png"
   }
  ],
  "turbo": [
