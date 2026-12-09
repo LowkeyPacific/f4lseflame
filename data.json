@@ -1,0 +1,258 @@
+{
+ "packs": [
+  {
+   "name": "phantom-default",
+   "c": "r",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/ptdneizojradtzb/%2521_%25C2%25A78%25C2%25A7l%255B_%25C2%25A7d%25C2%25A7lPhantom_%25C2%25A75%25C2%25A7lDefault_%25C2%25A78%25C2%25A7l%255D.zip/file"
+  },
+  {
+   "name": "lluris overlay",
+   "c": "r",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/57m8mpvv6mvs6qj/lluris_overlay.zip/file"
+  },
+  {
+   "name": "7FeatherClient",
+   "c": "t",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/sbe40fwkzdz3rrl/7FeatherClient_.rar/file"
+  },
+  {
+   "name": "iPikachu",
+   "c": "a",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/ne3r7p5p5889pq1/elPikachu.zip/file"
+  },
+  {
+   "name": "lokapack",
+   "c": "t",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/3ksqqs6f47f403x/lokapack.zip/file"
+  },
+  {
+   "name": "BlackTurquoise",
+   "c": "t",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/t5boecdfkvhb86n/%25C2%25A73%25C2%25A7_BlackTurquoise.zip/file"
+  },
+  {
+   "name": "BlackNebula",
+   "c": "n",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/nqbkfnjt0m30t5m/%2521_%25C2%25A78%25C2%25A7lBLACK_%25C2%25A75%25C2%25A7lNEBULA_%25C2%25A7r%25C2%25A7f-_%25C2%25A77%25C2%25A7oZ7.zip/file"
+  },
+  {
+   "name": "Baelprivate V1.1",
+   "c": "f",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/zkqexfcn5wfvyb0/%2521_%25C2%25A7c%25C2%25A7Baelprivate_V1.1_%25C2%25A7f%25C2%25A7l.zip/file"
+  },
+  {
+   "name": "AnimePack",
+   "c": "a",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/9mis66cv66mm6wn/anime.zip/file"
+  },
+  {
+   "name": "Doritos",
+   "c": "f",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/g85ts9vnroqyxe8/d4Doritos_Thqmas.rar/file"
+  },
+  {
+   "name": "Pink_Kuromi",
+   "c": "a",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/ne3r7p5p5889pq1/elPikachu.zip/file"
+  },
+  {
+   "name": "vape",
+   "c": "r",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/prrf7q3d0lprwj0/%25C2%25A78%25C2%25A75VAPE%25C2%25A78.zip/file"
+  },
+  {
+   "name": "Syeds-Mashup",
+   "c": "n",
+   "tag": "Netherite Pot",
+   "url": "https://www.mediafire.com/file/0nqyt4lqeg5vr7i/Syeds_Mashup.zip/file"
+  }
+ ],
+ "durapacks": [
+  {
+   "name": "Ferremc Dura 1.21.4+",
+   "c": "d",
+   "tag": "Netherite Pot",
+   "description": "High-durability overlay built for the latest versions.",
+   "url": "https://www.mediafire.com/file/zuimgtg2p9qyzjw/Ferremc_dura_1.21.4.zip/file"
+  },
+  {
+   "name": "Showy Overlay 1.21.4+",
+   "c": "d",
+   "tag": "Netherite Pot",
+   "description": "Clean durability readouts with a minimal HUD footprint.",
+   "url": "https://www.mediafire.com/file/n2tvsawen1ix1me/Showy_Overlay_1.21.4.zip/file"
+  },
+  {
+   "name": "Overley_Master_priv",
+   "c": "d",
+   "tag": "Ported by F4lseFlame",
+   "description": "Private overlay ported and verified for full CIT functionality.",
+   "url": "https://www.mediafire.com/file/2jm2o432de0j2xk/Overley_armor_Master_priv_working_ported_by_jesterfury.zip/file"
+  },
+  {
+   "name": "TigreSoto Overlay 2",
+   "c": "d",
+   "tag": "Netherite Pot",
+   "description": "Second-generation overlay tuned for elite competitive play.",
+   "url": "https://www.mediafire.com/file/1bk5mxjg2noyq2r/TigreSoto_Overlay_2_pero_1.21.4_%252B.zip/file"
+  }
+ ],
+ "modpacks": [
+  {
+   "name": "Peak aim",
+   "tag": "Fabric Vulkan",
+   "version": "1.21.11",
+   "description": "Tournament-grade Fabric setup tuned for vulkan rendering.",
+   "creator": "F4lseFlame",
+   "url": "https://www.mediafire.com/file/p69u6ahjpdw547d/mods.zip/file"
+  },
+  {
+   "name": "Xicz Private",
+   "tag": "Fabric Sodium",
+   "version": "1.21.11",
+   "description": "Private Sodium setup from one of the top PvP grinders.",
+   "creator": "Xicz",
+   "url": "https://www.mediafire.com/file/9xgq79tcvn4lf61/xicz_1.21.11.zip/file"
+  },
+  {
+   "name": "waltersillo",
+   "tag": "Fabric Vanilla",
+   "version": "1.21.8",
+   "description": "Lean vanilla-plus Fabric selection. No bloat, all frames.",
+   "creator": "waltersillo",
+   "url": "https://www.mediafire.com/file/9tipfqgi6x8lcu7/Mods_Walter_1.21.8.rar/file"
+  },
+  {
+   "name": "Sashia",
+   "tag": "Fabric Sodium",
+   "version": "1.21.11",
+   "description": "Sodium-driven pack tested in high-tier matches.",
+   "creator": "sashia2m",
+   "url": "https://www.mediafire.com/file/i1nzx9w26ozpmmh/sashia_1.21.11.rar/file"
+  },
+  {
+   "name": "Showy",
+   "tag": "Fabric",
+   "version": "All versions",
+   "description": "Maintained on Modrinth with versions for every release.",
+   "creator": "Show_y",
+   "url": "https://modrinth.com/modpack/showys-ht1-mods/versions"
+  },
+  {
+   "name": "iuseeMods",
+   "tag": "Fabric Sodium",
+   "version": "1.20.1",
+   "description": "Proven 1.20.1 loadout for legacy queue grinders.",
+   "creator": "iuseeMods",
+   "url": "https://www.mediafire.com/file/uy2j45zan4m3one/iuseeMods.zip/file"
+  },
+  {
+   "name": "JavPzii",
+   "tag": "Fabric Sodium",
+   "version": "1.21.11",
+   "description": "Latest-version pack with clean HUD and max frames.",
+   "creator": "JavPzii",
+   "url": "https://www.mediafire.com/file/cv5jpj9slslicy6/1.21.11.zip/file"
+  }
+ ],
+ "clients": [
+  {
+   "name": "Lunar Client",
+   "c": "c",
+   "tag": "FPS Boost",
+   "version": "Built-in Mods",
+   "description": "The industry standard for competitive PvP — a massive suite of built-in mods with aggressive FPS optimizations.",
+   "url": "https://www.lunarclient.com/"
+  },
+  {
+   "name": "Modrinth App",
+   "c": "c",
+   "tag": "Open Source",
+   "version": "Universal",
+   "description": "The modern way to manage your Minecraft experience. Lightning fast, open source, every mod loader supported.",
+   "url": "https://modrinth.com/app"
+  },
+  {
+   "name": "Feather Client",
+   "c": "c",
+   "tag": "Modded",
+   "version": "Lightweight",
+   "description": "Effortless mod management with a sleek, lightweight interface.",
+   "url": "https://feathermc.com/"
+  },
+  {
+   "name": "SK Launcher",
+   "c": "c",
+   "tag": "Reliable",
+   "version": "Performance",
+   "description": "A clean, reliable launcher for those who want a simple but powerful alternative.",
+   "url": "https://skmedix.pl/"
+  },
+  {
+   "name": "Astaroth Launcher",
+   "c": "c",
+   "tag": "Alpha",
+   "version": "Extreme FPS",
+   "description": "The bleeding edge of performance optimization, built for those who demand the absolute best.",
+   "url": "https://github.com/CPS7/Astaroth-Launcher/releases/tag/2.0.0"
+  }
+ ],
+ "exclusive": [
+  {
+   "name": "Nvidium (updated)",
+   "tag": "Rendering Engine",
+   "version": "updated till 26.1.x",
+   "description": "Fast NVIDIA-only rendering engine for Sodium. Massive frame-rate gains on supported GPUs.",
+   "url": "https://github.com/drouarb/nvidium/releases"
+  },
+  {
+   "name": "Reflex AntiLag",
+   "tag": "Latency",
+   "version": "updated till 1.21.11",
+   "description": "Implements NVIDIA Reflex in Minecraft to cut end-to-end system latency.",
+   "url": "https://modrinth.com/mod/reflex-antilag"
+  }
+ ],
+ "turbo": [
+  {
+   "name": "The Performance Build",
+   "tag": "Java 21 · 1.21.1+",
+   "description": "Chases maximum frame-rate with stable throughput. The default pick for high-end systems and competitive play.",
+   "args": "-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
+  },
+  {
+   "name": "Zero Latency Build",
+   "tag": "Java 21 · 1.21.1+",
+   "description": "Chases the lowest input lag and stutter. Uses ZGC for sub-millisecond pause times.",
+   "args": "-XX:+UseZGC -XX:+ZGenerational -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+PerfDisableSharedMem -XX:+UseStringDeduplication -XX:+UseNUMA"
+  },
+  {
+   "name": "The Smoothness Build",
+   "tag": "Java 21 · 1.21.1+",
+   "description": "Balanced for consistent frame delivery. Ideal for recording and streaming with zero visual jitter.",
+   "args": "-XX:+UseShenandoahGC -XX:ShenandoahGCHeuristics=compact -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+PerfDisableSharedMem -XX:+UseStringDeduplication -XX:MaxGCPauseMillis=5"
+  },
+  {
+   "name": "Extreme All-in-One",
+   "tag": "Java 21 · 1.21.1+",
+   "description": "The ultimate JVM configuration combining all optimizations for a truly superior experience.",
+   "args": "-XX:+UseZGC -XX:+ZGenerational -XX:+UnlockExperimentalVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+PerfDisableSharedMem -XX:+UseStringDeduplication -XX:+UseNUMA -XX:-OmitStackTraceInFastThrow -XX:AllocatePrefetchStyle=1 -XX:+ZProactive"
+  }
+ ],
+ "settings": {
+  "discord": "https://discord.gg/HU4bF5UzBm",
+  "youtube": "https://www.youtube.com/@F4lseFlame"
+ }
+}
